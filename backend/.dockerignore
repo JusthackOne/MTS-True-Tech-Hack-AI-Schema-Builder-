@@ -1,0 +1,9 @@
+
+*venv/
+*__pycache__/
+.venv/
+*.idea/
+*.iml
+*.ipr
+node_modules/
+.next
